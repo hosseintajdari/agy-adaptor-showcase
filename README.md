@@ -1,14 +1,12 @@
-<div align="center">
-
 # AGY Adaptor
 
 **An OpenAI-compatible face for a CLI endpoint.**
 
 [English](README.md) · [فارسی](README.fa.md)
 
-![Verified build evidence](assets/evidence.svg)
+![Status](https://img.shields.io/badge/status-in%20build-0969da?style=flat-square) ![Core](https://img.shields.io/badge/core-private-57606a?style=flat-square) ![Evidence](https://img.shields.io/badge/evidence-dated%202026--12--25-1a7f37?style=flat-square)
 
-</div>
+
 
 > This is a public showcase. The product core is private; no operational
 > code, keys or user data are published here. Status figures below are
