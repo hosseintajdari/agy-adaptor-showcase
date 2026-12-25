@@ -6,7 +6,8 @@
 
 [English](README.md) · [فارسی](README.fa.md)
 
-</div>
+![وضعیت](https://img.shields.io/badge/status-in%20build-0969da?style=flat-square) ![هسته](https://img.shields.io/badge/core-private-57606a?style=flat-square) ![شاهد](https://img.shields.io/badge/evidence-dated%202026--12--25-1a7f37?style=flat-square)
+
 
 <div dir="rtl">
 
@@ -32,4 +33,3 @@
 تاریخ‌دار را نشان می‌دهد؛ به اندازه‌ی قضاوت کارفرما یا شریک، نه به
 اندازه‌ی برداشتن نقشه.
 
-</div>
